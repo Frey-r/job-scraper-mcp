@@ -17,3 +17,6 @@ dev = [
     "pytest>=9.0.2",
     "pytest-asyncio>=1.3.0",
 ]
+
+[project.scripts]
+job-scraper-mcp = "job_scraper_mcp.server:main"
